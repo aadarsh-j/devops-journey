@@ -1,7 +1,11 @@
 
 # Learning log
 
-Heading	Facts to put in your own words
+## Week 0: Setup
+
+### What I set up
+
+### What went wrong
 What I set up	Lima, a Ubuntu 24.04 VM called lab, and this repo
 What went wrong	First a certificate error, then launch failed: timed out waiting for response
 How I investigated	The log showed the VM started but never got an IP address. Turning the VPN off and dropping to 1 CPU didn't fix it
